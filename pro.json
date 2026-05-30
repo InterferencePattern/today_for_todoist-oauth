@@ -1,0 +1,11 @@
+{
+  "client_id": "https://interferencepattern.github.io/todoist-one-oauth/pro.json",
+  "client_name": "Today for Todoist Pro",
+  "application_type": "native",
+  "token_endpoint_auth_method": "none",
+  "redirect_uris": [
+    "https://localhost/",
+    "gcm://oauth"
+  ],
+  "scope": "data:read_write"
+}
