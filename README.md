@@ -4,10 +4,10 @@ OAuth 2.0 Client ID Metadata Documents for the **Today for Todoist** Connect IQ 
 
 These tiny JSON files are the `client_id` values for the PKCE OAuth flow against Todoist. The `.prg` shipped on the watch references one of these URLs as its `client_id`; Todoist fetches the document at consent time and at token-exchange time to verify the client's identity and allowed redirect URIs.
 
-| File | Used by | Scope |
-|---|---|---|
-| [`free.json`](free.json) | Today for Todoist (free) | `data:read` |
-| [`pro.json`](pro.json) | Today for Todoist Pro | `data:read_write` |
+| File | Hosted URL (= its own `client_id`) | Used by | Scope |
+|---|---|---|---|
+| [`free.json`](free.json) | `https://interferencepattern.github.io/today_for_todoist-oauth/free.json` | Today for Todoist (free) | `data:read` |
+| [`pro.json`](pro.json) | `https://interferencepattern.github.io/today_for_todoist-oauth/pro.json` | Today for Todoist Pro | `data:read_write` |
 
 ## Hosting requirements
 

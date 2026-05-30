@@ -1,5 +1,5 @@
 {
-  "client_id": "https://interferencepattern.github.io/todoist-one-oauth/free.json",
+  "client_id": "https://interferencepattern.github.io/today_for_todoist-oauth/free.json",
   "client_name": "Today for Todoist",
   "application_type": "native",
   "token_endpoint_auth_method": "none",
